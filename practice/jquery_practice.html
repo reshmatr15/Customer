@@ -1,0 +1,27 @@
+<html>
+<head>
+<title>jquery effects</title>
+<script src="js/jquery.min.js"></script>
+<script>
+$(document).ready(function(){
+$("#b1").click(function(){
+$("#h").hide(2000,function(){
+alert("sentance is hided now");
+});
+});
+$("#b2").click(function(){
+$("#h").show();
+});
+});
+</script>
+</head>
+<body>
+<span id="h"><p>Hiding experiment</p></span>
+
+<button id="b1">hide</button>
+<button id="b2">show</button>
+
+
+
+</body>
+</html>

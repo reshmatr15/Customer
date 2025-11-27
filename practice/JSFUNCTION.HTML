@@ -1,0 +1,21 @@
+<html>
+<head>
+<script>
+function add(){
+var a=parseInt(document.getElementById("val1").value,10);
+/*alert(a);*/
+var b=parseInt(document.getElementById("val2").value,10);
+var c;
+document.getElementById("result").value=a+b;
+/*document.getElementById("dem").style.display="block";*/
+}
+</script>
+</head>
+<body>
+<h1>ADDITION OF TWO NUMBERS</h1>
+<br/>Enter first number<input type="number" id="val1"/><br/>
+Enter second number<input type="number" id="val2"/><br/>
+<button onclick="add()">ADD</button>
+<br/><p  id="dem" style="display:none;">The result is: </p> <input id="result" /><!--<p id="result"></p>-->
+</body>
+</html>

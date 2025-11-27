@@ -1,0 +1,35 @@
+<html>
+<head>
+
+</head>
+<body>
+<h1>ADDITION OF TWO NUMBERS</h1>
+<p id="demo"></p>
+<script>
+var g=3;
+var t=7;
+var o=g+t;
+document.getElementById("result").value=o;
+function add(){
+var a=document.getElementById("val1").value;
+/*alert(a);*/
+var b=document.getElementById("val2").value;
+var c=a+b;
+//document.getElementById("result").value=c;
+//var a,b,c;
+//a=2;
+//b=3;
+//c=a+b;
+//document.write("The result is:"+ " "+c);
+//document.getElementById("demo").innerHTML=c;
+/*document.getElementById("dem").style.display="block";*/
+}
+</script>
+<h1>ADDITION OF TWO NUMBERS</h1>
+<br/>Enter first number<input type="number" id="val1"/><br/>
+Enter second number<input type="number" id="val2"/><br/>
+<button onclick="add()">ADD</button>
+<br/><p  id="dem" style="display:none;">The result is: </p> <input id="result" /><!--<p id="result"></p>-->
+</body>
+</html>
+
